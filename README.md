@@ -1,0 +1,1 @@
+A user opens their browser to this app, types in a stock ticker, and the Flask backend (app.py) fetches the recent data, uses a pre-trained Keras AI model (model.keras) via a prediction utility (predictor.py) to forecast where the stock price is heading, and displays that prediction back to the user on a web dashboard (index.html).
